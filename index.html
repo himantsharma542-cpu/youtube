@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Please wait…</title>
+  <style>
+    body {
+      background: #0f172a;
+      color: white;
+      font-family: Arial;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .box {
+      background: #020617;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      background: #22c55e;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    button:hover {
+      background: #16a34a;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>🔐 Secure Content</h2>
+  <p>Content dekhne ke liye continue karo</p>
+  <button onclick="go()">Continue</button>
+</div>
+
+<script>
+  function go() {
+    window.location.href = "https://www.youtube.com/watch?v=nSPFheLI0Pk"; // yaha final link
+  }
+</script>
+
+</body>
+</html>
